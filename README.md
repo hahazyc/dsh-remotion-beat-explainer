@@ -41,7 +41,7 @@
 
 ### 发布到 npm 之后
 
-`dsh-remotion-beat-explainer` 这个包名目前未被 npm 占用（2026-12-27 查询）。维护者在仓库内执行：
+维护者在仓库内执行：
 
 ```powershell
 npm login
