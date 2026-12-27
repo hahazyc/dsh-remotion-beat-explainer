@@ -16,7 +16,7 @@
 
 ## 这是什么 skill
 
-《恋爱脑》式 Remotion 卡点中文科普短片的制作方法：音乐优先 / 无配音、单一炭黑+象牙白+暖红、居中舞台、44px 底部字幕、强拍标题、动态图表、章节转场、16:9 / 30fps 工程与校验流程。安装插件后，模型会在匹配的任务里看到这份 skill；用户也可以直接用 `/remotion-beat-explainer` 显式调用。
+爆火vibe Remotion 卡点中文科普短片的制作方法：音乐优先 / 无配音、单一炭黑+象牙白+暖红、居中舞台、44px 底部字幕、强拍标题、动态图表、章节转场、16:9 / 30fps 工程与校验流程。安装插件后，模型会在匹配的任务里看到这份 skill；用户也可以直接用 `/remotion-beat-explainer` 显式调用。
 
 > 插件带的是 skill 的**说明、规范和历史经验**，不包含作者的 `love-brain-10s` 成片工程、音乐、素材、字体或 `node_modules`。要实际做片，需要有自己的 Remotion 工程，以及 Node / Python / FFmpeg。原文里作者本机路径已换成（或保留为）`<your-project-root>`、`<path-to-Edge>` 之类的占位符，请按本机路径替换。
 
@@ -60,7 +60,7 @@ dsh-remotion-beat-explainer
 - **Client 半**（`client.js`，纯浏览器 JS）：监听当前 DSH 会话输入框的 `InputState`；当草稿末尾恰好是 `/remotion-beat-explainer`（允许后面只有空白）时，用一次 `setDraft` 追加三行字段。它不发送消息、不调用网络。
 - 模板只针对这个 skill 的精确 token；其他 skill、普通文本里提到该 token 后继续写字、以及已经填写过模板的草稿都不会被改动。
 
-### 本地已有同名 skill 时谁会赢
+### 本地已有同名 skill 时
 
 我在本机 DSH Desktop `0.4.0-rc.1` 实测：如果 `~/.dsh/skills/remotion-beat-explainer` 这份**本地同名 skill 仍在**，`skill` 工具加载的是本地版；把本地目录临时移出 `~/.dsh/skills` 后，`skill` 工具立刻改为加载本插件打包的版本（base directory 指向插件的 `skills/remotion-beat-explainer/`）。
 
