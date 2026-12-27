@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Remotion beat explainer skill",
+    "description": "Installs the remotion-beat-explainer skill with its full reference files. Invoking the skill also prefills 主题 / 主色调 / 风格 in the composer."
+  }
+}
