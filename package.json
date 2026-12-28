@@ -1,7 +1,7 @@
 {
   "name": "dsh-remotion-beat-explainer",
-  "version": "1.6.1",
-  "description": "A DSH plugin that installs the remotion-beat-explainer skill: music-driven, beat-aligned Chinese Remotion explainers with no on-screen 'for illustration only' disclaimers, mandatory 'made by hahazyc' plus a small 'made with Deepseek V4.1-Flash 1214' end credit, and varied per-topic structure/visuals. Prefills 主题 / 主色调 / 风格.",
+  "version": "1.7.0",
+  "description": "A DSH plugin that installs the remotion-beat-explainer skill: music-driven, beat-aligned Chinese Remotion explainers with broader visual vocabulary (real-world scenes, people doing things, animals, sun/moon, plants, everyday objects) as well as geometric diagrams, no on-screen 'for illustration only' disclaimers, dual 'made by hahazyc' plus small 'made with Deepseek V4.1-Flash 1214' credits, and varied per-topic structure. Prefills 主题 / 主色调 / 风格.",
   "keywords": [
     "dsh",
     "deepseek-harness",

@@ -2,8 +2,8 @@
 
 把 **`remotion-beat-explainer` skill 本身**装进 DeepSeek Harness 的 DSH 插件。别人只要安装这一个插件，就同时得到：
 
-1. **完整的 skill 与参考资料**（`SKILL.md` + `references/*.md`，共 16 个 Markdown 文件）——不需要再手动复制到 `~/.dsh/skills`；
-> **v1.6.1：画面去免责声明，片尾双署名**：新片画面默认删除“该图仅为示意 / 概念示意 / 非实测数据 / 仅供参考”等类似注释（口径与来源保留在报告/说明中）；片尾必须**保留 `made by hahazyc`**，并**加上小字 `made with Deepseek V4.1-Flash 1214`**，两个署名都要显示，不能互相替换或删除；模型署名比作者署名小，但仍清楚可读（1080p 基准约 20–24px）。v1.5.0 的反套路、不默认观察室/电视屏包装，以及 v1.4.0 的自由结构和视觉规则继续保留。插件不含音乐，调用不会自动换成那首歌——需用户提供本地音频路径。
+1. **完整的 skill 与参考资料**（`SKILL.md` + `references/*.md`，共 17 个 Markdown 文件）——不需要再手动复制到 `~/.dsh/skills`；
+> **v1.7.0：视觉形态多样化**：新片不能全片只有几何形、图标或图表；默认至少要有可辨认的现实场景、正在做事的小人、动物、太阳月亮、植物、日常物件或真实材质等具象元素，而且要参与叙事。几何与图表继续用，但作为混合视觉语言的一部分。此前的规则继续有效：画面删除“仅为示意”类免责声明小字；片尾保留 `made by hahazyc` 并加小字 `made with Deepseek V4.1-Flash 1214`；不默认观察室/电视包装。插件不含音乐，调用不会自动换成那首歌——需用户提供本地音频路径。
 
 2. **输入框三行模板**——在 `/` 菜单选择它（或直接输入完整 `/remotion-beat-explainer`）时，输入框自动出现：
 
@@ -18,7 +18,7 @@
 
 ## 这是什么 skill
 
-爆火 vibe Remotion 卡点中文科普短片的制作方法：音乐优先 / 无配音、按实测拍点落切点、画面有真实动画主题、动态信息图与章节转场、工程与校验流程。**结构、视觉、配色、图表和结尾由每支片的主题决定，不套固定模板**；也**不默认把内容装进观察室/电视/监控/旧屏幕界面**。《恋爱脑》的炭黑红黑、居中舞台、九段顺序只是参考案例。新片画面不放“仅为示意/概念示意/非实测数据”等免责声明小字；片尾保留 `made by hahazyc`，并加小字 `made with Deepseek V4.1-Flash 1214`。安装插件后，模型会在匹配的任务里看到这份 skill；用户也可以直接用 `/remotion-beat-explainer` 显式调用。
+爆火 vibe Remotion 卡点中文科普短片的制作方法：音乐优先 / 无配音、按实测拍点落切点、画面有真实动画主题、动态信息图与章节转场、工程与校验流程。**结构、视觉、配色、图表和结尾由每支片的主题决定，不套固定模板**；**画面默认混合具象形态与现实场景（人物动作、动物、太阳月亮、植物、日常物件等），不全片停留在几何图形和图标**；也不默认把内容装进观察室/电视/监控/旧屏幕界面。《恋爱脑》的炭黑红黑、居中舞台、九段顺序只是参考案例。新片画面不放“仅为示意/概念示意/非实测数据”等免责声明小字；片尾保留 `made by hahazyc`，并加小字 `made with Deepseek V4.1-Flash 1214`。安装插件后，模型会在匹配的任务里看到这份 skill；用户也可以直接用 `/remotion-beat-explainer` 显式调用。
 
 > 插件带的是 skill 的**说明、规范和历史经验**，不包含作者的 `love-brain-10s` 成片工程、音乐、素材、字体或 `node_modules`。要实际做片，需要有自己的 Remotion 工程，以及 Node / Python / FFmpeg。原文里作者本机路径已换成（或保留为）`<your-project-root>`、`<path-to-Edge>` 之类的占位符，请按本机路径替换。
 
@@ -26,11 +26,11 @@
 
 ### 从 tarball 安装（当前可直接分发的方式）
 
-把 `dsh-remotion-beat-explainer-1.6.1.tgz` 发给对方。对方在 DSH 中：
+把 `dsh-remotion-beat-explainer-1.7.0.tgz` 发给对方。对方在 DSH 中：
 
 1. 左侧 **插件 / Plugins → Add plugin**
 2. 选第三方插件安装（若有下拉选项）
-3. 在包名/路径框里填这个 `.tgz` 的**绝对路径**，如 `C:\Users\你\Downloads\dsh-remotion-beat-explainer-1.6.1.tgz`
+3. 在包名/路径框里填这个 `.tgz` 的**绝对路径**，如 `C:\Users\你\Downloads\dsh-remotion-beat-explainer-1.7.0.tgz`
 4. 确认安装，等它显示已启用
 5. 开一个新会话，输入 `/remotion`，选择 `remotion-beat-explainer`；输入框会自动出现模板。填好后发送即可。
 
@@ -74,8 +74,8 @@ dsh-remotion-beat-explainer
 
 ## 兼容性
 
-- **v1.6.1 兼容 DSH 0.4.0-rc.1**。Host/Client 代码沿用 v1.3.0，已在 DSH Desktop **0.4.0-rc.1**（Windows / profile `desktop`）实测：Host 行 active，`/remotion` 技能菜单可用，选择后输入框自动补出三行。
-- `engines.dsh` 设为 `^0.4.0-rc.1`。旧版 `1.0.0`（`engines.dsh: ^0.3.0-rc.5`）适用于 DSH 0.3.0-rc.5；`1.1.0`、`1.2.0`、`1.3.0`、`1.4.0`、`1.5.0`、`1.6.0` 是 0.4.0-rc.1 的早期版本；请使用当前的 **1.6.1**。
+- **v1.7.0 兼容 DSH 0.4.0-rc.1**。Host/Client 代码沿用 v1.3.0，已在 DSH Desktop **0.4.0-rc.1**（Windows / profile `desktop`）实测：Host 行 active，`/remotion` 技能菜单可用，选择后输入框自动补出三行。
+- `engines.dsh` 设为 `^0.4.0-rc.1`。旧版 `1.0.0`（`engines.dsh: ^0.3.0-rc.5`）适用于 DSH 0.3.0-rc.5；`1.1.0`、`1.2.0`、`1.3.0`、`1.4.0`、`1.5.0`、`1.6.0`、`1.6.1` 是 0.4.0-rc.1 的早期版本；请使用当前的 **1.7.0**。
 - 浏览器模板只在带有 Web 客户端的 DSH 中显示；skill 注册在 DSH Host 中，不依赖浏览器。
 
 ## 文件
@@ -91,7 +91,7 @@ dsh-remotion-beat-explainer/
 ├─ README.md / LICENSE
 └─ skills/remotion-beat-explainer/
    ├─ SKILL.md
-   └─ references/*.md   15 份：反八股创意变奏、视觉 brief、时间轴、动画库、渲染/校验/打包、迭代记录、节奏卡点复用等
+   └─ references/*.md   16 份：反八股创意变奏、具象视觉形态（场景/人物/动物/自然物）、视觉 brief、时间轴、动画库、渲染/校验/打包、迭代记录、节奏卡点复用等
 ```
 
 ## 许可证
