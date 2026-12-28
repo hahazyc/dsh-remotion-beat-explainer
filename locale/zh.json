@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "《恋爱脑》Remotion 卡点科普片 skill",
-    "description": "安装后立即提供 remotion-beat-explainer skill（完整说明与参考资料）；调用时还会在输入框自动填入「主题：/主色调：/风格：」三行。"
+    "title": "Remotion 卡点科普片 skill",
+    "description": "安装后立即提供 remotion-beat-explainer skill（完整说明与参考资料）：音乐驱动、拍点对齐、真实内容，但叙事结构、视觉和配色随主题变化，不套《恋爱脑》模板。调用时还会在输入框自动填入「主题：/主色调：/风格：」三行。"
   }
 }
