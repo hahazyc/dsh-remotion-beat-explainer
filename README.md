@@ -2,7 +2,9 @@
 
 把 **`remotion-beat-explainer` skill 本身**装进 DeepSeek Harness 的 DSH 插件。别人只要安装这一个插件，就同时得到：
 
-1. **完整的 skill 与参考资料**（`SKILL.md` + `references/*.md`，共 14 个 Markdown 文件）——不需要再手动复制到 `~/.dsh/skills`；
+1. **完整的 skill 与参考资料**（`SKILL.md` + `references/*.md`，共 15 个 Markdown 文件）——不需要再手动复制到 `~/.dsh/skills`；
+> **v1.2.0 新增“同节奏换主题（Rhythm-Clone）”工作流**：换主题、文案和画面，但保留 v24 的音轨、3194 帧 / 106.4667s / 113.105 BPM、31 张字幕区间与十个章节卡点。详见 `skills/remotion-beat-explainer/references/reuse-v24-rhythm.md`。
+
 2. **输入框三行模板**——在 `/` 菜单选择它（或直接输入完整 `/remotion-beat-explainer`）时，输入框自动出现：
 
 ```text
@@ -24,11 +26,11 @@
 
 ### 从 tarball 安装（当前可直接分发的方式）
 
-把 `dsh-remotion-beat-explainer-1.1.0.tgz` 发给对方。对方在 DSH 中：
+把 `dsh-remotion-beat-explainer-1.2.0.tgz` 发给对方。对方在 DSH 中：
 
 1. 左侧 **插件 / Plugins → Add plugin**
 2. 选第三方插件安装（若有下拉选项）
-3. 在包名/路径框里填这个 `.tgz` 的**绝对路径**，如 `C:\Users\你\Downloads\dsh-remotion-beat-explainer-1.1.0.tgz`
+3. 在包名/路径框里填这个 `.tgz` 的**绝对路径**，如 `C:\Users\你\Downloads\dsh-remotion-beat-explainer-1.2.0.tgz`
 4. 确认安装，等它显示已启用
 5. 开一个新会话，输入 `/remotion`，选择 `remotion-beat-explainer`；输入框会自动出现模板。填好后发送即可。
 
@@ -72,8 +74,8 @@ dsh-remotion-beat-explainer
 
 ## 兼容性
 
-- **v1.1.0 适配 DSH 0.4.0-rc.1**，已在 DSH Desktop **0.4.0-rc.1**（Windows / profile `desktop`）实测：Host 行 active，`/remotion` 技能菜单可用，选择后输入框自动补出三行。
-- `engines.dsh` 设为 `^0.4.0-rc.1`。旧版 `1.0.0`（`engines.dsh: ^0.3.0-rc.5`）适用于 DSH 0.3.0-rc.5，保留在发布目录的旧版包中；0.4.0-rc.1 用户请装 `1.1.0`。
+- **v1.2.0 兼容 DSH 0.4.0-rc.1**，已在 DSH Desktop **0.4.0-rc.1**（Windows / profile `desktop`）实测：Host 行 active，`/remotion` 技能菜单可用，选择后输入框自动补出三行。
+- `engines.dsh` 设为 `^0.4.0-rc.1`。旧版 `1.0.0`（`engines.dsh: ^0.3.0-rc.5`）适用于 DSH 0.3.0-rc.5；`1.1.0` 是最初的 0.4.0-rc.1 版本；请使用当前的 **1.2.0**。
 - 浏览器模板只在带有 Web 客户端的 DSH 中显示；skill 注册在 DSH Host 中，不依赖浏览器。
 
 ## 文件
@@ -89,7 +91,7 @@ dsh-remotion-beat-explainer/
 ├─ README.md / LICENSE
 └─ skills/remotion-beat-explainer/
    ├─ SKILL.md
-   └─ references/*.md   13 份：视觉 brief、时间轴、动画库、渲染/校验/打包、迭代记录等
+   └─ references/*.md   14 份：视觉 brief、时间轴、动画库、渲染/校验/打包、迭代记录、同节奏换主题等
 ```
 
 ## 许可证
